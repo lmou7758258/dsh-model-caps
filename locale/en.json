@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Model capability autofill",
+    "description": "Watches llm-pi-ai settings and, for every manually declared custom relay (a provider with a baseURL), adds image to defaultInput and fills in the low/medium/high/xhigh/max reasoning effort levels for each model. Existing mappings stay unchanged; only missing fields are written. Change image, levels, onlyCustom and exclude in the plugin config. It only declares capabilities: if the upstream model or gateway does not support them, reasoning or image input still won't work. Newly added models are filled in a few seconds after the settings are saved."
+  }
+}

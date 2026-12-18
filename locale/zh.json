@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "模型能力自动补齐",
+    "description": "监听 llm-pi-ai 的设置变化：凡是用户手动声明的自定义中转站（带 baseURL 的 provider），自动为 defaultInput 补上 image（图像输入），并为每个模型补齐 low/medium/high/xhigh/max 五档推理强度。已有映射保持不变，只写入缺失字段。可在插件配置中修改 image、levels、onlyCustom、exclude。限制：仅声明能力，若上游模型或网关不支持，实际仍无法推理或读图；新增模型后，插件会在设置保存后几秒内补齐。"
+  }
+}

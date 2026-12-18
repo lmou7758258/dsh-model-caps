@@ -1,0 +1,13 @@
+# dsh-model-caps：监听 llm-pi-ai 设置变化，为自定义中转站自动补齐能力声明。
+- insert:
+    - id: model-caps
+      name: '@local/dsh-model-caps'
+      config:
+        # 为每个自定义渠道的 defaultInput 加上 image
+        image: true
+        # 每个模型条目都要具备的推理强度档位（缺哪个补哪个，已有映射保持不变）
+        levels: [low, medium, high, xhigh, max]
+        # 只处理带 baseURL 的手动声明渠道
+        onlyCustom: true
+        # 不想被自动处理的渠道 ID
+        exclude: []
